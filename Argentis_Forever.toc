@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: Argentis |cff32CD32Core|r
+## Notes: Global Combat Foundation + UI Framework
+## Author: ThePeregris
+## Version: 1.12
+## SavedVariables: ArgentisCoreDB
+## DefaultState: enable
+
+ArgentisCore.lua
