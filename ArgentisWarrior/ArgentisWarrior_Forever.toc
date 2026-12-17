@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: Argentis |cff32CD32Warrior|r
+## Notes: Tank/Arms/Fury Combat Rotation Module for WoW:Forever
+## Author: ThePeregris
+## Version: 2.0
+## SavedVariables: ArgentisWarDB
+## Dependencies: ArgentisCore
+## OptionalDeps: ItemRack
+## DefaultState: enable
+
+ArgentisWarrior.lua
